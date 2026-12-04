@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fisio Gisela · Fisioteràpia Empordà</title>
+<meta name="description" content="Fisio Gisela, fisioteràpia a l'Empordà. Proposta de web.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, reassuring; a clinic that explains instead of selling.
+   IDEA: a movement study, the line a body draws when it moves without pain.
+   PICTURE: a figure mid-stretch built from a few soft shapes, with its motion arc traced in persimmon.
+   COLOUR and TYPE: ink blue field, sky support, persimmon accent; Familjen Grotesk titles, Figtree body.
+   LAYOUT: blue hero band, white working sections, booking form as the closing band. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1530);--ink:light-dark(#18213f,#e8edff);--soft:light-dark(#55607f,#a9b3d6);
+--blue:light-dark(#1d2b53,#16214a);--sky:light-dark(#dfe8ff,#1e2a57);--acc:#ff6b3d;--line:light-dark(#e3e7f2,#26315c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",Figtree,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--acc);color:#1a0d07;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--acc);color:#1a0d07;font-size:14px;text-align:center;padding:8px 16px}
+.nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:12px max(5vw,16px)}
+.logo{display:flex;gap:10px;align-items:center;text-decoration:none}
+.logo b{font-family:"Familjen Grotesk";font-weight:700;font-size:20px;line-height:1.1;display:block}
+.logo small{display:block;font-size:13px;color:#c9d4f5;line-height:1.2}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0;font-size:15px}
+.nav ul a{text-decoration:none;opacity:.85;padding:10px 0;display:inline-block}
+.nav ul a:hover{opacity:1}
+</style>
+<div class="demo">Proposta de web · els textos, preus i dades de contacte són d'exemple</div>
+<nav class="nav" aria-label="Principal">
+  <a class="logo" href="#inici"><svg width="30" height="30" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#ff6b3d"/><path d="M14 22V9m0 5-5-4m5 7 5-5" stroke="#1d2b53" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span><b>Fisio Gisela</b><small>Fisioteràpia Empordà</small></span></a>
+  <ul><li><a href="#tractaments">Tractaments</a></li><li><a href="#visita">Primera visita</a></li><li><a href="#preus">Preus</a></li><li><a href="#cita">Demanar hora</a></li></ul>
+</nav>
+
+<style>
+.hero{background:var(--blue);color:#fff;padding-top:clamp(28px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .kicker{font-size:17px;color:#ffb59c;font-weight:600;margin:0 0 12px}
+.hero h1{font-size:clamp(40px,6vw,64px);margin-bottom:18px}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:#c9d4f5;max-width:34em;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:32px;font-size:15px;color:#c9d4f5}
+.facts b{color:#fff;font-weight:600}
+.fig-hero{aspect-ratio:1/1;max-height:520px;width:100%}
+.arc{stroke-dasharray:640;stroke-dashoffset:640;animation:draw 2.4s .3s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.fig-hero{max-height:360px;order:-1}}
+</style>
+<header class="band hero" id="inici">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Fisio Gisela · Fisioteràpia Empordà</p>
+      <h1>Torna a moure't sense dolor</h1>
+      <p class="lead">Sessions de 50 minuts, sempre amb la Gisela i amb un pla d'exercicis per fer a casa. T'expliquem què et passa abans de començar el tractament.</p>
+      <div class="cta"><a class="btn" href="#cita">Demanar hora</a><a class="btn ghost" href="#tractaments">Veure tractaments</a></div>
+      <div class="facts"><span><b>Dl–Dv</b> 8:00–21:00</span><span><b>Ds</b> 9:00–14:00</span><span><b>Aparcament</b> gratuït a prop</span></div>
+    </div>
+    <svg class="fig-hero" viewBox="0 0 400 400" role="img" aria-label="Il·lustració d'una persona estirant el braç, amb la línia del seu moviment">
+      <defs>
+        <radialGradient id="glow" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#2d3f75"/><stop offset="1" stop-color="#1d2b53" stop-opacity="0"/></radialGradient>
+        <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd2bd"/><stop offset="1" stop-color="#f0a989"/></linearGradient>
+        <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e4ecff"/><stop offset="1" stop-color="#a9bbef"/></linearGradient>
+      </defs>
+      <circle cx="200" cy="190" r="190" fill="url(#glow)"/>
+      <ellipse cx="200" cy="362" rx="120" ry="12" fill="#0f1836" opacity=".6"/>
+      <rect x="70" y="330" width="260" height="22" rx="11" fill="#ff6b3d" opacity=".9"/>
+      <path class="arc" d="M96 250 C 90 140, 170 60, 292 70" stroke="#ff6b3d" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="6 10"/>
+      <circle cx="292" cy="70" r="7" fill="#ff6b3d"/>
+      <path d="M186 238 L160 330" stroke="#3b4f8f" stroke-width="30" stroke-linecap="round"/>
+      <path d="M214 238 L246 330" stroke="#33467f" stroke-width="30" stroke-linecap="round"/>
+      <path d="M170 150 Q200 132 232 150 L224 246 Q200 256 178 246 Z" fill="url(#cloth)"/>
+      <path d="M224 150 Q232 196 224 246 Q212 250 206 250 Q216 200 210 146 Z" fill="#8ea3e3" opacity=".55"/>
+      <path d="M222 156 L262 104 L284 74" stroke="url(#skin)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M176 160 L150 206 L156 240" stroke="#e9a487" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="200" cy="114" r="26" fill="url(#skin)"/>
+      <path d="M176 108 Q184 82 210 86 Q228 92 226 110 Q214 98 192 104 Z" fill="#2a2140"/>
+      <circle cx="210" cy="118" r="26" fill="#fff" opacity=".08"/>
+    </svg>
+  </div>
+</header>
+
+<style>
+.trat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0;border-top:2px solid var(--ink)}
+.trat article{padding:24px 20px 28px 0;border-bottom:1px solid var(--line)}
+.trat h3{font-size:22px;margin-bottom:8px}
+.trat p{margin:0;color:var(--soft)}
+.trat .for{display:block;margin-top:12px;font-size:14px;color:var(--ink);font-weight:500}
+.intro{max-width:40em;color:var(--soft);margin:0 0 32px}
+</style>
+<section class="band" id="tractaments">
+  <div class="wrap">
+    <h2>Què tractem</h2>
+    <p class="intro">Combinem teràpia manual i exercici. La llitera alleuja, però el que evita que el dolor torni és el que fas entre sessions.</p>
+    <div class="trat" id="tratList"></div>
+  </div>
+</section>
+
+<style>
+.visit{background:var(--sky)}
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
+.steps li{position:relative;padding-top:56px}
+.steps li::before{content:attr(data-n);position:absolute;top:0;left:0;width:42px;height:42px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-family:"Familjen Grotesk";font-weight:700;font-size:18px}
+:root[data-theme=dark] .steps li::before{background:var(--acc);color:#1a0d07}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .steps li::before{background:var(--acc);color:#1a0d07}}
+.steps h3{font-size:21px;margin-bottom:6px}
+.steps p{margin:0;color:var(--soft)}
+.steps .t{font-size:14px;font-weight:600;color:var(--ink);display:block;margin-bottom:4px}
+</style>
+<section class="band visit" id="visita">
+  <div class="wrap">
+    <h2>Com és la primera visita</h2>
+    <ol class="steps">
+      <li data-n="1"><span class="t">10 minuts</span><h3>Ens expliques</h3><p>Des de quan et fa mal, què ho empitjora i què vols tornar a fer: córrer, dormir d'una tirada, agafar el teu fill en braços.</p></li>
+      <li data-n="2"><span class="t">15 minuts</span><h3>Valorem</h3><p>Proves de mobilitat i força per trobar l'origen, que no sempre és on fa mal.</p></li>
+      <li data-n="3"><span class="t">25 minuts</span><h3>Tractem i planifiquem</h3><p>Primera sessió de tractament i te'n vas amb 2 o 3 exercicis gravats al mòbil i una estimació de sessions.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.prices{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+table{width:100%;border-collapse:collapse}
+td,th{padding:14px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--soft);border-bottom:2px solid var(--ink)}
+td.p{text-align:right;white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--soft);margin-top:12px}
+.bono{background:var(--blue);color:#fff;border-radius:20px;padding:28px}
+.bono h3{font-size:26px;margin-bottom:10px}
+.bono p{color:#c9d4f5;margin:0 0 18px}
+.bono .big{font-family:"Familjen Grotesk";font-size:clamp(40px,5vw,52px);font-weight:700;color:#fff;line-height:1}
+@media(max-width:760px){.prices{grid-template-columns:1fr}}
+</style>
+<section class="band" id="preus">
+  <div class="wrap prices">
+    <div>
+      <h2>Preus clars</h2>
+      <table>
+        <thead><tr><th>Sessió</th><th style="text-align:right">Preu</th></tr></thead>
+        <tbody id="priceRows"></tbody>
+      </table>
+      <p class="note">Preus d'exemple per a la proposta. S'accepta targeta i Bizum.</p>
+    </div>
+    <aside class="bono">
+      <h3>Bo de 5 sessions</h3>
+      <p>Per a lesions que necessiten seguiment. Vàlid 4 mesos i el pots compartir amb algú de casa.</p>
+      <div class="big">220 €</div>
+      <p style="margin-top:8px">Estalvies 40 € respecte a les sessions soltes</p>
+      <a class="btn" href="#cita">Reservar amb bo</a>
+    </aside>
+  </div>
+</section>
+
+<style>
+.book{background:var(--blue);color:#fff}
+.book .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px)}
+.book p{color:#c9d4f5}
+.where{margin-top:24px;font-size:15px;line-height:1.7}
+.where b{color:#fff}
+form{display:grid;gap:16px;background:var(--bg);color:var(--ink);border-radius:20px;padding:clamp(20px,3vw,32px)}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+input:focus,select:focus,textarea:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px #ff6b3d40}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.slots{display:flex;flex-wrap:wrap;gap:8px}
+.slots button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.slots button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#1a0d07;font-weight:600}
+.ok{display:none;border-radius:14px;padding:16px;background:var(--sky);color:var(--ink)}
+.ok.show{display:block}
+.err{color:#d93a12;font-size:14px;min-height:1em}
+@media(max-width:760px){.book .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+</style>
+<section class="band book" id="cita">
+  <div class="wrap">
+    <div>
+      <h2>Demana hora</h2>
+      <p>Tria el dia i la franja, i et confirmem per WhatsApp en menys de 2 hores dins l'horari de la consulta.</p>
+      <div class="where">
+        <b>Adreça</b><br>Carrer de l'Exemple, 12 · Empordà (adreça d'exemple)<br>
+        <b>Telèfon</b><br>972 000 000 (número d'exemple)<br>
+        <b>Com arribar</b><br>Aparcament gratuït a 2 minuts a peu
+      </div>
+    </div>
+    <form id="f" novalidate>
+      <div class="row2">
+        <label>Nom<input id="nom" autocomplete="name" required></label>
+        <label>Telèfon<input id="tel" type="tel" autocomplete="tel" inputmode="tel" required></label>
+      </div>
+      <label>Motiu de la consulta
+        <select id="mot"></select>
+      </label>
+      <label>Dia<input id="dia" type="date" required></label>
+      <div><span style="font-weight:500;font-size:15px">Franja</span>
+        <div class="slots" id="slots" role="group" aria-label="Franja horària"></div></div>
+      <label>Hi ha alguna cosa que hàgim de saber? (opcional)<textarea id="msg" rows="3"></textarea></label>
+      <p class="err" id="err" aria-live="polite"></p>
+      <button class="btn" type="submit">Sol·licitar hora</button>
+      <div class="ok" id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer><div class="wrap"><span>Fisio Gisela · Fisioteràpia Empordà</span><span>Disseny i desenvolupament: Nau</span></div></footer>
+
+<script>
+{
+const trat=[
+ ["Esquena i coll","Lumbàlgies, cervicàlgies i aquella contractura que torna cada cop que passes moltes hores assegut.","Per a: teletreball, estudiants, conductors"],
+ ["Lesions esportives","Esquinços, tendinopaties i trencaments fibril·lars, amb tornada progressiva al teu esport.","Per a: running, pàdel, futbol, muntanya"],
+ ["Sòl pelvià","Valoració i tractament durant l'embaràs, el postpart o en cas de pèrdues d'orina.","Per a: embaràs, postpart, menopausa"],
+ ["Readaptació després d'una operació","Genoll, espatlla o maluc: recuperar mobilitat i força pas a pas.","Per a: pròtesis, lligament creuat, manegot dels rotadors"],
+ ["Dolor de mandíbula","Bruxisme, cruixits i dolor en mastegar, en coordinació amb el teu dentista.","Per a: bruxisme, ATM, cefalees"],
+ ["Exercici terapèutic","Grups de màxim 4 persones per enfortir-te i no recaure.","Per a: després de l'alta, prevenció"]
+];
+document.getElementById('tratList').innerHTML=trat.map(t=>`<article><h3>${t[0]}</h3><p>${t[1]}</p><span class="for">${t[2]}</span></article>`).join('');
+
+const preus=[["Primera visita (valoració + tractament)","55 €"],["Sessió de seguiment, 50 min","52 €"],["Sòl pelvià, 50 min","60 €"],["Grup d'exercici, mes (1 dia/setmana)","45 €"]];
+document.getElementById('priceRows').innerHTML=preus.map(p=>`<tr><td>${p[0]}</td><td class="p">${p[1]}</td></tr>`).join('');
+
+const mot=document.getElementById('mot');
+mot.innerHTML=trat.map(t=>`<option>${t[0]}</option>`).join('')+'<option>No ho tinc clar</option>';
+
+const franges=["Matí (8–14 h)","Tarda (14–18 h)","Última hora (18–21 h)"];
+const slots=document.getElementById('slots');
+slots.innerHTML=franges.map((f,i)=>`<button type="button" aria-pressed="${i===1}">${f}</button>`).join('');
+slots.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;slots.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));});
+
+const dia=document.getElementById('dia');
+const pad=n=>String(n).padStart(2,'0');
+const t=new Date();const avui=`${t.getFullYear()}-${pad(t.getMonth()+1)}-${pad(t.getDate())}`;
+dia.min=avui;
+
+const f=document.getElementById('f'),err=document.getElementById('err'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{
+  e.preventDefault();ok.classList.remove('show');
+  const nom=document.getElementById('nom').value.trim(),tel=document.getElementById('tel').value.replace(/\s/g,'');
+  if(!nom){err.textContent='Escriu el teu nom perquè et puguem trucar.';return;}
+  if(!/^\+?\d{9,12}$/.test(tel)){err.textContent='Revisa el telèfon: necessitem 9 xifres, per exemple 612 345 678.';return;}
+  if(!dia.value){err.textContent='Tria un dia per a la visita.';return;}
+  const d=new Date(dia.value+'T12:00');
+  if(d.getDay()===0){err.textContent='Els diumenges la consulta és tancada. Tria un altre dia.';return;}
+  err.textContent='';
+  const fr=slots.querySelector('[aria-pressed=true]').textContent;
+  const data=d.toLocaleDateString('ca-ES',{weekday:'long',day:'numeric',month:'long'});
+  ok.textContent='';
+  const b=document.createElement('b');b.textContent='Sol·licitud preparada. ';
+  ok.append(b,`${nom}, t'escriuríem al ${tel} per confirmar la visita del ${data}, ${fr.toLowerCase()}. En aquesta proposta no s'envia res.`);
+  ok.classList.add('show');
+});
+}
+</script>
+</body>
+</html>
